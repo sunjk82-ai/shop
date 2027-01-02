@@ -216,4 +216,9 @@ document.querySelectorAll('.sm-sec').forEach(function(s){var v=[].some.call(s.qu
 document.querySelectorAll('details').forEach(function(d){if(q)d.open=true;});
 document.querySelectorAll('.sm-h').forEach(function(h){h.style.display=q?'none':'';});
 none.style.display=(q&&!hit)?'block':'none';});})();</script>
-</main></body></html>
+</main><script>(function(){if(navigator.webdriver)return;
+var t=/[?&]t=1/.test(location.search)?'test-':'',d=new Date(Date.now()+324e5).toISOString().slice(0,10).replace(/-/g,'');
+function hit(k){try{fetch('https://abacus.jasoncameron.dev/hit/smood-shop-t7k2/'+t+k+'-'+d,{keepalive:true,credentials:'omit',referrerPolicy:'no-referrer'}).catch(function(){});}catch(e){}}
+hit('v');try{if(localStorage.getItem('sm-day')!==t+d){localStorage.setItem('sm-day',t+d);hit('u');}}catch(e){}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.sm-card');if(!a)return;
+hit('c');var s=a.closest('.sm-sec');if(s)hit('c'+s.id.slice(2));},true);})();</script></body></html>
